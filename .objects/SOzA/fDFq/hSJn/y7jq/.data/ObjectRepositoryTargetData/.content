@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m-f9xArzIUydSIYreh_n5g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="770f368f-6bde-4de0-b9a4-5247075734a1" CvType="AnyWordGroup" DesignTimeRectangle="1083, 695, 44, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname=' Type Coverage Amount Remaining Message' parentid='longProcessPage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' class='' tag='SPAN' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="975a958e-bd51-466a-9982-99cd560aa6d9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="770f368f-6bde-4de0-b9a4-5247075734a1" CvTextArea="708, 585, 336, 18" CvTextArgument="Deductibles - In and Out of Network" CvType="Text" DesignTimeRectangle="708, 582, 733, 28" FuzzySelectorArgument="&lt;webctrl type='' tag='LEGEND' class='legend' aaname='Deductibles - In and Out of Network' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Deductibles - In and Out of Network' /&gt;" Guid="bc6177ae-38fd-4e5a-99ef-ab59d20bddb5" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="770f368f-6bde-4de0-b9a4-5247075734a1" CvTextArea="1082, 637, 63, 14" CvTextArgument="Remaining" CvType="Text" DesignTimeRectangle="1077, 629, 165, 29" FuzzySelectorArgument="&lt;webctrl aaname=' Type Coverage Amount Remaining Message' parentid='longProcessPage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' class='' tag='TH' aaname='                       ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Remaining' /&gt;" Guid="e1094276-641b-4a08-bf8a-bd94d00b4405" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="37da1d52e07445a0fd018971bcdc737c.png" xmlns="">0thwWHZ252U2iAKfwCL-mVg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

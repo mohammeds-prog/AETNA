@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Procedure Code",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "BbJ7uSc6z0aoRViYLfEFDw",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/BbJ7uSc6z0aoRViYLfEFDw",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-10-17T17:58:27.9075879Z",
+  "Updated": "2025-10-17T17:58:27.9075879Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

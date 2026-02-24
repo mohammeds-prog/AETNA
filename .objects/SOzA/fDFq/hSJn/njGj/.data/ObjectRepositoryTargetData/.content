@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_R33-kQLqEq8PCLILQDzpQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="3070f4a9-dbcb-4b9c-abfa-7d132c5aac9c" CvElementArea="865, 871, 90, 31" CvTextArea="877, 879, 67, 12" CvTextArgument="New Search" CvType="Button" DesignTimeRectangle="867, 872, 87, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl id='id313' tag='A' /&gt;" Guid="1fea937c-e690-4815-922b-ac7c2d5e78c2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="8f1ac3cd0d59b97bd7f8213e1e2463ca.png" xmlns="">01t2NTc_nGEOpl6qV7xf1Bw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

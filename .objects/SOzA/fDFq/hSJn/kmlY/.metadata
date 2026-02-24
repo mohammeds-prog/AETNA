@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Plan Level Remarks",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kmlYVqPIZ02QQs6wXvufSA",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/kmlYVqPIZ02QQs6wXvufSA",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-11-20T15:07:28.6859951Z",
+  "Updated": "2025-11-20T15:07:28.6859951Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

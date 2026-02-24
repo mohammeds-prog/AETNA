@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Mk1dm_dsbkK_Bxq4vNUOuw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="681895a6-e99e-4df2-a84a-f8c7978ed847" CvType="AnyWordGroup" DesignTimeRectangle="949, 687, 128, 29" FuzzySelectorArgument="&lt;webctrl aaname=' Type Coverage Amount Remaining Message' parentid='longProcessPage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' class='' tag='TD' aaname='                       ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="aa0396da-1a06-4983-a527-d152b799579d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="681895a6-e99e-4df2-a84a-f8c7978ed847" CvTextArea="953, 637, 49, 12" CvTextArgument="Amount" CvType="Text" DesignTimeRectangle="949, 629, 128, 29" FuzzySelectorArgument="&lt;webctrl aaname=' Type Coverage Amount Remaining Message' parentid='longProcessPage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' class='' tag='TH' aaname='                       ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Amount' /&gt;" Guid="e9d897c6-2499-46f8-a320-616b4a1a6389" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="681895a6-e99e-4df2-a84a-f8c7978ed847" CvTextArea="708, 585, 336, 18" CvTextArgument="Deductibles - In and Out of Network" CvType="Text" DesignTimeRectangle="708, 582, 733, 28" FuzzySelectorArgument="&lt;webctrl type='' tag='LEGEND' class='legend' aaname='Deductibles - In and Out of Network' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Deductibles - In and Out of Network' /&gt;" Guid="8ce9aee2-4494-4770-ad99-b28713c02475" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c9e4a3afe140b1cee532835f574d3ceb.png" xmlns="">07YNjoCfuEkWbNxhAwq3C9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

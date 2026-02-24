@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SANJAY GANESH",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "_8kM-SIa2kO9b1HDKj6FsA",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/_8kM-SIa2kO9b1HDKj6FsA",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-10-24T18:01:39.6478431Z",
+  "Updated": "2025-10-24T18:01:39.6478431Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

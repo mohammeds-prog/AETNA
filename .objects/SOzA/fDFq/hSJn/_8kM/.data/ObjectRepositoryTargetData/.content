@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qHaJ6k9MIkCDsENE8wII7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="791bdcbb-0bee-4fb8-b502-e884707594a6" CvTextArea="697, 506, 101, 12" CvTextArgument="SANJAY GANESH" CvType="Text" DesignTimeRectangle="698, 506, 100, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='id162' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='SANJAY GANESH' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='SANJAY GANESH' /&gt;" Guid="81d00f7a-f866-46a8-b5d0-e97a3d6e9418" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Eligibility Response' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="791bdcbb-0bee-4fb8-b502-e884707594a6" CvTextArea="697, 448, 35, 12" CvTextArgument="Name" CvType="Text" DesignTimeRectangle="692, 441, 180, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='id162' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Name' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Name' /&gt;" Guid="c7c1ac39-78e6-4dae-b102-1e66ac351613" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="32b98ed887f95cca3d0c4085777feee1.png" xmlns="">0RNwcX8Uz-k-D9TCkzrr4Zw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

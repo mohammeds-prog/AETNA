@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BxNNrICKv0eIJwtjXTRx5w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" DesignTimeRectangle="900, 1039, 389, 14" FuzzySelectorArgument="&lt;ctrl name='ClaimConnect - Patient Details and Benefit Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='' role='grouping' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Enter procedure code(s) separated by a comma. Ex: D0120, D0140.' /&gt;" Guid="58fc90fc-7d16-42da-a904-397d6aa919aa" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ClaimConnect - Patient Details and Benefit Search - Google Chrom*' /&gt;" SearchSteps="FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="97d67d50ba0272a69c55f1c0cbb1c422.png" xmlns="">0kTq8ml6kiEueE-uaKpf17A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

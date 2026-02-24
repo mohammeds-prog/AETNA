@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Plan Begin",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "CfypZcFk-EOXQ1dvm8Tcag",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/CfypZcFk-EOXQ1dvm8Tcag",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-11-20T15:08:54.4440997Z",
+  "Updated": "2025-11-20T15:08:54.4440997Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

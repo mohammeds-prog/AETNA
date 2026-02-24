@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VhT1br-rvkOhOs4YoAa9RQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="8d45f806-92a3-4f9b-b5aa-c9e7862a399c" CvType="AnyWordGroup" DesignTimeRectangle="955, 366, 44, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname=' Type Coverage Amount Remaining Message' parentid='longProcessPage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='SPAN' class='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="92849e66-faeb-499a-a736-bfc17b8cb73a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8d45f806-92a3-4f9b-b5aa-c9e7862a399c" CvTextArea="805, 366, 36, 14" CvTextArgument="Family" CvType="Text" DesignTimeRectangle="800, 358, 149, 29" FuzzySelectorArgument="&lt;webctrl aaname=' Type Coverage Amount Remaining Message' parentid='longProcessPage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' class='' tag='TD' aaname='                       ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Family' /&gt;" Guid="6544f052-8c05-411b-b003-fd849a89f4c5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fe9489abcab675cacb0e1800c8e6b0b3.png" xmlns="">06Nn0D9dPJkGOinvsd8YeOg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

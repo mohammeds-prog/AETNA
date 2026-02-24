@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="G_WfcV1np02-7lLOFFjtmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="8733c72a-0741-4b36-bf2e-b20e949a48d3" CvType="AnyWordGroup" DesignTimeRectangle="962, 533, 102, 12" ElementType="Text" Guid="f12ee3c6-293e-466c-8c41-c26540f9490a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8733c72a-0741-4b36-bf2e-b20e949a48d3" CvTextArea="812, 533, 44, 13" CvTextArgument="Group#:" CvType="Text" DesignTimeRectangle="812, 533, 44, 14" ElementType="Text" Guid="2bd46565-8daf-4a3a-8217-1f7325b49a89" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d69b8a27809b8f16400cc98ef5ec1976.png" xmlns="">09WgGN7sX2kmtNEk1ueqIsw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

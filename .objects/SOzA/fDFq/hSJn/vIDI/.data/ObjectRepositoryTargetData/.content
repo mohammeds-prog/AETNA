@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="72c50jaHlkiUji9SEeCbJQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="77d2a4ad-7b79-4f70-bc95-40c0ee19b6db" CvTextArea="884, 601, 149, 12" CvTextArgument="Aetna Dental Plans - 60054" CvType="Text" DesignTimeRectangle="878, 595, 370, 27" FullSelectorArgument="&lt;webctrl aaname='tal Plans - 60054' tag='DIV' /&gt;" Guid="9e6a50c8-0ff3-4b4a-85df-ec4d09251028" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="77d2a4ad-7b79-4f70-bc95-40c0ee19b6db" CvTextArea="712, 579, 58, 15" CvTextArgument="Patient" CvType="Text" DesignTimeRectangle="712, 579, 58, 15" ElementType="Text" Guid="f92f60a1-29e7-48d3-a853-7045071b59e8" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ca867c8ec37e1bf6ff6c5fbdf207554e.png" xmlns="">0vSM1kEAQ8UKPs3ft6UysFg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

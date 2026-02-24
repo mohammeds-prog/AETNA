@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Payer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "8F3O71OgkUys80_JglMs7Q",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/8F3O71OgkUys80_JglMs7Q",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-10-17T17:54:55.4206629Z",
+  "Updated": "2025-10-17T17:54:55.4206629Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

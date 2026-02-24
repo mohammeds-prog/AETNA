@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YqsEhtxZJk-4--kBDnyfiw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="f583cde1-86c3-4ef3-ae0e-5632ad3a4585" CvElementArea="873, 522, 381, 31" CvType="InputBox" DesignTimeRectangle="882, 525, 344, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Select a Payer' tag='SPAN' type='' class='select2-chosen' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Select a Payer' /&gt;" Guid="b38021ff-ea51-4b9c-9a87-904f753837f1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f583cde1-86c3-4ef3-ae0e-5632ad3a4585" CvTextArea="712, 519, 46, 19" CvTextArgument="Payer" CvType="Text" DesignTimeRectangle="713, 497, 140, 60" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='idb' tag='H3' type='' class='' aaname='Payer' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Payer' /&gt;" Guid="626c4b96-201f-4e72-8ff0-970be194ef2f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9e76d1e227b79eaea1611e3ff1462f8a.png" xmlns="">0-zHC6UGOg0W6y623mkmaHA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

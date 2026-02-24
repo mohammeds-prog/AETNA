@@ -1,0 +1,14 @@
+﻿{
+  "Name": "View Benefits",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "bljVV2XA70-jia4Wg1h9XQ",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/bljVV2XA70-jia4Wg1h9XQ",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-10-17T17:59:54.4963688Z",
+  "Updated": "2025-10-17T17:59:54.4963688Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New Search",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "o7x6bwNXQEej1R3-i9s9hg",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/o7x6bwNXQEej1R3-i9s9hg",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-10-17T18:27:34.0979589Z",
+  "Updated": "2025-10-17T18:27:34.0979589Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

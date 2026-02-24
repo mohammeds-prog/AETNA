@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6ypqoTPkB0KG4uu-AKjFtg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="b74ded1c-f766-42f9-b5fc-67d6846e56b1" CvElementArea="874, 433, 381, 31" CvType="InputBox" DesignTimeRectangle="882, 436, 344, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Select Billing Provider' tag='SPAN' type='' class='select2-chosen' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Select Billing Provider' /&gt;" Guid="d16fcfce-1b1c-457d-9d83-3cf79aed27c2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b74ded1c-f766-42f9-b5fc-67d6846e56b1" CvTextArea="712, 417, 68, 16" CvTextArgument="Provider" CvType="Text" DesignTimeRectangle="713, 396, 140, 60" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H3' type='' class='' aaname='Provider' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Provider' /&gt;" Guid="34e29d14-97d8-4c40-8425-d0237964f652" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="60f92996d23cae0fa31df2d61108c92e.png" xmlns="">0Shl12W5B40amYqXpLcIUMQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

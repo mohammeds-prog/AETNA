@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mt85n4DEmk6ACM8VnTxLCg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="7cc67623-0f32-445b-81ef-232ceffe84e0" CvElementArea="707, 743, 734, 58" CvType="InputBox" DesignTimeRectangle="709, 745, 731, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='longProcessPage' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TD' class='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="2384bdda-527f-4e14-a423-d39b71a56fea" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7cc67623-0f32-445b-81ef-232ceffe84e0" CvTextArea="708, 709, 181, 18" CvTextArgument="Plan Level Remarks" CvType="Text" DesignTimeRectangle="708, 706, 733, 28" FuzzySelectorArgument="&lt;webctrl type='' tag='LEGEND' class='legend' aaname='Plan Level Remarks' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Plan Level Remarks' /&gt;" Guid="43101373-b006-452d-bb8a-07afcf3281f3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1985f9699f7ff25b44541908f4f35173.png" xmlns="">0t8eEi6zm4EyHuULNA3zBgA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

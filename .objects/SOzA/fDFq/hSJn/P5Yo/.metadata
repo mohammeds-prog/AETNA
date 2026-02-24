@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Amount(1)",
+  "Type": "Element",
+  "Id": "P5YogMUGmE-31gwcTkblAw",
+  "Reference": "t8LlrM1Y9UmTKMbfoqHJgQ/P5YogMUGmE-31gwcTkblAw",
+  "ParentRef": "t8LlrM1Y9UmTKMbfoqHJgQ/hSJndPip8EmJwe8zirukRw",
+  "Created": "2025-11-20T15:03:02.93033Z",
+  "Updated": "2025-11-20T15:03:02.93033Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

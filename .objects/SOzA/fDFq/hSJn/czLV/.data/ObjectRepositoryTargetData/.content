@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="r8l2Q6n24EqfKjTA6XScOA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" DesignTimeRectangle="878, 531, 370, 47" FuzzySelectorArgument="&lt;webctrl type='' tag='DIV' class='select2-result-label' aaname='Dr.  Khurana - 441 N WEBER RD, 1043336548, 364284079, 019 024452' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Dr. Pradeep Khurana - 441 N WEBER RD, 1043336548, 364284079, 019 024452' /&gt;" Guid="ccb63943-835d-44c5-92b5-7a3748752c31" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5c112c0b-d59a-4611-91fc-325ac3a75aec" CvTextArea="712, 442, 68, 16" CvTextArgument="Provider" CvType="Text" DesignTimeRectangle="712, 442, 68, 16" ElementType="Text" Guid="64384cd2-7db5-4370-a74a-79a3d74c2010" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c2b3fdda1888771f0e7339cdc71499d1.png" xmlns="">051eDtIVv10qAhsU61JfJZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

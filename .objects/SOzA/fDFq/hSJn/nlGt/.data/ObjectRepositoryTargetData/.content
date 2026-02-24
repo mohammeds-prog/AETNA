@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FCFk-MY_R0ONoNBI_5VE6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="9f77f6f6-fff9-481e-ab2d-15e0cf2faa80" CvElementArea="1374, 781, 74, 31" CvTextArea="1386, 790, 50, 12" CvTextArgument="Continue" CvType="Button" DesignTimeRectangle="1376, 783, 70, 28" ElementType="Button" FullSelectorArgument="&lt;webctrl id='id4' tag='BUTTON' /&gt;" Guid="549be88c-f3fe-4fb7-9962-1159ed7cd024" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9f77f6f6-fff9-481e-ab2d-15e0cf2faa80" CvElementArea="691, 771, 110, 49" CvTextArea="710, 787, 56, 15" CvTextArgument="Actions" CvType="Button" DesignTimeRectangle="693, 773, 92, 46" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='action-title' parentid='id16' tag='DIV' type='' aaname='Actions' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Actions' /&gt;" Guid="97760ae3-ea9e-4f9e-a71d-5fe43898f7c9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d931b06d21c66ad4324a7134fcd18a2d.png" xmlns="">02mwtgDdadEKwa8B6ZndtnQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

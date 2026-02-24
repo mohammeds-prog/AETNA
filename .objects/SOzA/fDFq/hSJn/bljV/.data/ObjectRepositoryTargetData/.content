@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oM5voTkj00aa0qdYHyhrVg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="31d4fc71-0a55-4431-b606-d0dad505b918" CvElementArea="1026, 692, 96, 31" CvTextArea="1037, 701, 74, 12" CvTextArgument="View Benefits" CvType="Button" DesignTimeRectangle="1028, 694, 93, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='id42' tag='A' /&gt;" Guid="66e8e09d-1958-4a85-9b6d-f7199899c90d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Patient Details and Benefit Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="31d4fc71-0a55-4431-b606-d0dad505b918" CvElementArea="900, 653, 360, 32" CvType="InputBox" DesignTimeRectangle="901, 656, 358, 26" ElementType="InputBox" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;input' tag='INPUT' type='text' /&gt;" Guid="b6c4563c-5e98-4500-b7b9-920883195420" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f15005ff4784c323ac42bf75040c7b27.png" xmlns="">0repDvws6dkOmVsySyTqeCw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
